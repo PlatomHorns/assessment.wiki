@@ -3,4 +3,4 @@
 あなたの名前を入力し、「診断する」ボタンを押してください。
 
 ## 診断結果
-[あなたのいいところ診断](https://platomhorns.github.io/assessment/assessment.html)
+[あなたのいいところ診断](Results)
